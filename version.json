@@ -1,4 +1,4 @@
 {
-    "versao":  "2.3.0",
-    "notas":  "Correções de bugs e melhorias de estabilidade."
+    "versao": "2.3.1",
+    "notas": "Na capa, a conferência do dinheiro considera apenas a Mooca. O controle de dinheiro da Vila Moura foi removido, mantendo o voucher separado."
 }
