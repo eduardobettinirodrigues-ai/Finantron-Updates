@@ -1,4 +1,4 @@
 {
-    "versao": "2.3.1",
-    "notas": "Na capa, a conferência do dinheiro considera apenas a Mooca. O controle de dinheiro da Vila Moura foi removido, mantendo o voucher separado."
+    "versao": "2.3.2",
+    "notas": "A conciliação da Sicredi identifica Mooca e Vila Moura pelo número da maquininha, mesmo quando elas têm o mesmo código de estabelecimento."
 }
