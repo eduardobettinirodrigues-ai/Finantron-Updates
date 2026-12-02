@@ -1,4 +1,4 @@
 {
-    "versao": "2.3.2",
-    "notas": "A conciliação da Sicredi identifica Mooca e Vila Moura pelo número da maquininha, mesmo quando elas têm o mesmo código de estabelecimento."
+    "versao": "2.3.3",
+    "notas": "A conciliação considera a Mooca. Os vouchers da Vila Moura aparecem em um quadro informativo separado na Capa, por dia e no Total Geral."
 }
