@@ -1,4 +1,4 @@
 {
-    "versao": "2.3.4",
-    "notas": "O quadro Voucher Vila Moura na Capa agora mostra também o valor bruto dos vouchers aprovados nos extratos importados, por dia e no Total Geral."
+    "versao": "2.3.5",
+    "notas": "A importação de vendas usa apenas o Relatório Moeda da Mooca. O quadro Voucher Vila Moura na Capa mostra os vouchers aprovados nos extratos, por dia e no Total Geral."
 }
